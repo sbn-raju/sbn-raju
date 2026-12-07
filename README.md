@@ -37,7 +37,8 @@ I'm a developer from **Hyderabad, India** who genuinely enjoys the part of an ap
 
 | Role | Company | When | Highlights |
 |:--|:--|:--|:--|
-| **AI Engineer Intern** | Techsophy | Sep 2025 – Present | AI app that generates hospital SOPs; React + TypeScript dashboard to manage them (FastAPI, LangChain, GPT, PostgreSQL) |
+| **Associate Software Engineer** | Techsophy | Sep 2026 – Present | AI app that generates hospital SOPs; React + TypeScript dashboard to manage them (FastAPI, LangChain, GPT, PostgreSQL) |
+| **AI Engineer Intern** | Techsophy | Sep 2025 – Aug 2026 | AI app that generates hospital SOPs; React + TypeScript dashboard to manage them (FastAPI, LangChain, GPT, PostgreSQL) |
 | **Full Stack Developer Intern** | Sevak Digital Technologies | Jun 2025 – Aug 2025 | Custom ERP for student & staff management; message-queue based services (Node.js, React, RabbitMQ) |
 | **Backend Developer Intern** | SwasthMind | Feb 2024 – May 2025 | REST APIs powering a Flutter app; owned deployments with Jenkins & SonarQube quality gates |
 | **Backend Developer (Freelance)** | Collasyn | Project | Doctor-appointment platform with booking, scheduling, Razorpay payments and Twilio SMS |
@@ -68,18 +69,19 @@ npm ecosystem for secure browser-to-S3 uploads via pre-signed URLs. Frontend SDK
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 [E-Commerce Microservices](https://github.com/sbn-raju/microservice-application)
-Polyglot microservices — API gateway, onboarding and order-listing services in Node.js, order-placing service in Python — orchestrated with Docker Compose.
+### ⌨️ [Clash Of Code](https://github.com/sbn-raju/clashofcode)
+clashofcode is a self-hosted competitive programming platform. Developers solve problems in a browser code editor and have their code judged against hidden test cases. Admins write the problems, attach test cases and a reference solution, and publish them once the reference solution passes every test.
 
-`Node.js` `FastAPI` `Prisma` `PostgreSQL` `MongoDB` `Docker`
+`Node.js` `React.js` `Prisma` `PostgreSQL` `MongoDB` `Docker` `Redis` `Mongoose ORM` `Code Mirror`
 
 </td>
 <td width="50%" valign="top">
 
-### 🎧 [Customer Support Agent](https://github.com/sbn-raju/customer-support-agent-adk)
-Streamlit support assistant built on **Google ADK + Gemini** that looks up customer data through tools to answer questions about plans, orders, payments and tickets. Includes tests.
+### 🛒 [AdWall](https://github.com/sbn-raju/adwall)
+AdWall is a two-sided advertisement marketplace that connects advertisers with property owners who have unused, high-visibility spaces such as compound walls, building facades, and properties near highways.
 
-`Python` `Google ADK` `Gemini` `Streamlit` `pytest`
+`Node.js` `React.js` `Prisma` `PostgreSQL` `Razorpay` 
+
 
 </td>
 </tr>
