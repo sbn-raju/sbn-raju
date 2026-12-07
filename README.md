@@ -105,23 +105,6 @@ CRM backend for HyperRide with S3 storage, RabbitMQ workers, real-time updates o
 </tr>
 </table>
 
-<details>
-<summary><b>More projects</b></summary>
-<br/>
-
-| Project | What it is | Stack |
-|:--|:--|:--|
-| [vision-ai](https://github.com/sbn-raju/vision-ai) | AI video assistant: speech-to-text, visual analysis, embeddings & RAG | Python, RAG |
-| [mcp_server](https://github.com/sbn-raju/mcp_server) | Model Context Protocol server | Python, MCP |
-| [ai-agent-calculator](https://github.com/sbn-raju/ai-agent-calculator) | Tool-calling agent built with LangGraph | LangChain, LangGraph, Express |
-| [nextjs-subdomain-SaaS-application](https://github.com/sbn-raju/nextjs-subdomain-SaaS-application) | Multi-tenant SaaS with subdomain routing | Next.js, TypeScript, Upstash Redis, shadcn/ui |
-| [Messaging_Queues_BullMQ](https://github.com/sbn-raju/Messaging_Queues_BullMQ) | Queue-backed enrolment notifications | BullMQ, Redis, PostgreSQL |
-| [Bulk_Order_Uploading](https://github.com/sbn-raju/Bulk_Order_Uploading) | CSV bulk-ingestion API | Express, Multer, PostgreSQL |
-| [customer-churn-prediction](https://github.com/sbn-raju/customer-churn-prediction) | Telco customer churn model | Python, scikit-learn, Pandas |
-| [sbn-raju-dev](https://github.com/sbn-raju/sbn-raju-dev) | Terminal-styled interactive portfolio | React, Vite, TypeScript, Tailwind |
-
-</details>
-
 ---
 
 ## 🛠️ Tech Stack
