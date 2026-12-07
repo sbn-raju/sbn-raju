@@ -6,7 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full+Stack+%26+Backend+Engineer;Building+multi-agent+AI+systems;Scalable+APIs+%7C+Queues+%7C+ERP+Platforms;B.Tech+CSE+%40+KLU)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sbn--raju--dev-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://sbnraju.in)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sbnraju-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://sbnraju.in)
 [![Email](https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:simhardrinagaraju@gmail.com)
 [![npm](https://img.shields.io/badge/npm-snap--bucket-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/snap-bucket)
 
