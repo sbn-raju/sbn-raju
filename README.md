@@ -77,10 +77,10 @@ clashofcode is a self-hosted competitive programming platform. Developers solve 
 </td>
 <td width="50%" valign="top">
 
-### 🛒 [AdWall](https://github.com/sbn-raju/adwall)
-AdWall is a two-sided advertisement marketplace that connects advertisers with property owners who have unused, high-visibility spaces such as compound walls, building facades, and properties near highways.
+### 🤖 [NotebookRAG](https://github.com/sbn-raju/NotebookRAG)
+A NotebookLM-style research assistant. Users create notebooks, upload their own sources (PDFs, docs, text, web links), and chat with an AI that answers only from those sources, with citations back to the exact passages.
 
-`Node.js` `React.js` `Prisma` `PostgreSQL` `Razorpay` 
+`React.js (Vite + TypeScript), Tailwind CSS, Aceternity UI` `Python FastAPI` `MongoDB` `MongoDB` `AWS S3` `Redis` `RabbitMQ` `OpenAI APIs`
 
 
 </td>
@@ -88,18 +88,19 @@ AdWall is a two-sided advertisement marketplace that connects advertisers with p
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 [Vaidora](https://github.com/sbn-raju/vaidora)
-A custom-built full-stack platform designed for an Ayurveda doctor to manage online classes and patient consultations. The platform provides dedicated dashboards for three user roles: users, administrators, and doctors. Patients can browse available consultation slots, make payments through Razorpay, and book appointments.
+### 🛒 [AdWall](https://github.com/sbn-raju/adwall)
+AdWall is a two-sided advertisement marketplace that connects advertisers with property owners who have unused, high-visibility spaces such as compound walls, building facades, and properties near highways.
 
-`React` `Redux` `MUI` `Express` `PostgreSQL` `Razorpay` `Twilio`
+`Node.js` `React.js` `Prisma` `PostgreSQL` `Razorpay` 
+
 
 </td>
 <td width="50%" valign="top">
 
-### 🏢 [Orvix](https://github.com/sbn-raju/orvix)
-CRM backend for HyperRide with S3 storage, RabbitMQ workers, real-time updates over Socket.IO, scheduled jobs and Excel exports.
+### 🏥 [Vaidora](https://github.com/sbn-raju/vaidora)
+A custom-built full-stack platform designed for an Ayurveda doctor to manage online classes and patient consultations. The platform provides dedicated dashboards for three user roles: users, administrators, and doctors. Patients can browse available consultation slots, make payments through Razorpay, and book appointments.
 
-`Node.js` `PostgreSQL` `RabbitMQ` `Socket.IO` `AWS S3`
+`React` `Redux` `MUI` `Express` `PostgreSQL` `Razorpay` `Twilio`
 
 </td>
 </tr>
