@@ -59,7 +59,7 @@ Multi-agent co-pilot for LinkedIn posts. A **Research → Draft → Critique →
 </td>
 <td width="50%" valign="top">
 
-### 📦 [Snap Bucket](https://github.com/sbn-raju/snap-bucket)
+### 📦 [snapbuckit](https://github.com/sbn-raju/snap-bucket)
 npm ecosystem for secure browser-to-S3 uploads via pre-signed URLs. Frontend SDK with progress tracking + Express router on the backend — ~150 lines of boilerplate down to under 15.
 
 `TypeScript` `AWS S3` `Express` `npm`
